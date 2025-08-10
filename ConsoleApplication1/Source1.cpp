@@ -1,0 +1,19 @@
+#include <iomanip> // 引入std::setw (可以指定输出数据的宽度)
+#include <iostream>
+
+int sizeTest()
+{
+    std::cout << std::left; // 左对齐
+    std::cout << std::setw(16) << "bool:" << sizeof(bool) << " bytes\n";
+    std::cout << std::setw(16) << "char:" << sizeof(char) << " bytes\n";
+    std::cout << std::setw(16) << "short:" << sizeof(short) << " bytes\n";
+    std::cout << std::setw(16) << "int:" << sizeof(int) << " bytes\n";
+    std::cout << std::setw(16) << "long:" << sizeof(long) << " bytes\n";
+    std::cout << std::setw(16) << "long long:" << sizeof(long long) << " bytes\n";
+    std::cout << std::setw(16) << "float:" << sizeof(float) << " bytes\n";
+    std::cout << std::setw(16) << "double:" << sizeof(double) << " bytes\n";
+    std::cout << std::setw(16) << "long double:" << sizeof(long double) << " bytes\n";
+    int x = 10;
+    std::cout << std::setw(16) << "int x:" << sizeof(x) << " bytes\n";
+    return 0;
+}
