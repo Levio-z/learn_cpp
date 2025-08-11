@@ -3,3 +3,7 @@
 // 2) 这里是 .h 文件内容
 int add(int x, int y); // add函数声明，不要忘记分号
 int sizeTest();
+int unsignedTest();
+int fastIntTest();
+int infTest();
+int testChar();

@@ -126,6 +126,10 @@
     <ClCompile Include="ConsoleApplication1.cpp" />
     <ClCompile Include="Source.cpp" />
     <ClCompile Include="Source1.cpp" />
+    <ClCompile Include="Source2.cpp" />
+    <ClCompile Include="Source3.cpp" />
+    <ClCompile Include="Source4.cpp" />
+    <ClCompile Include="Source5.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="add.h" />
